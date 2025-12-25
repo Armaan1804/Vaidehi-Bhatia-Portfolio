@@ -1,0 +1,62 @@
+* {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    color: #221516;
+    line-height: 1.6;
+    background-color: #f4f4f1;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Lora', Georgia, serif;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    color: #221516;
+}
+
+p {
+    font-size: 1.125rem;
+    line-height: 1.75;
+    color: #221516;
+}
+
+.nav-link {
+    color: #3b0510;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav-link:hover {
+    color: #221516;
+}
+
+.portfolio-item {
+    transform: translateY(0);
+    transition: transform 0.3s;
+}
+
+.portfolio-item:hover {
+    transform: translateY(-8px);
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fade-in {
+    animation: fadeIn 0.6s ease-out;
+}
+
+.get-in-touch-btn:hover {
+    background-color: #221516 !important;
+    color: #f4f4f1 !important;
+}
